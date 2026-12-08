@@ -102,7 +102,7 @@
     <rect x="342" y="18" width="14" height="14" rx="2" fill="#21262d"/>
     <rect x="342" y="36" width="14" height="14" rx="2" fill="#0e4429"/>
     <rect x="342" y="54" width="14" height="14" rx="2" fill="#39d353"/>
-    <rect x="342" y="72" width="14" height="14" rx="2" fill="#006d32"/>
+    <rect x="342" y="72" width="14" height="14" rx="2" fill="#26a641"/>
     <rect x="360" y="0" width="14" height="14" rx="2" fill="#0e4429"/>
     <rect x="360" y="18" width="14" height="14" rx="2" fill="#21262d"/>
     <rect x="360" y="36" width="14" height="14" rx="2" fill="#21262d"/>
@@ -132,5 +132,5 @@
   <text x="530" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">6 days</text>
 
   <text x="530" y="138" font-family="'Courier New', Consolas, monospace" font-size="10" letter-spacing="1" fill="#8b949e">THIS YEAR</text>
-  <text x="530" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">851</text>
+  <text x="530" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">856</text>
 </svg>
