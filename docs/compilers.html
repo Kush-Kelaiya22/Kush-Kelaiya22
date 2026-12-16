@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Compilers, Languages &amp; GPU Compute — Kush Chaitanya Kelaiya</title>
-  <meta name="description" content="Safe-C GCC plugin, C-Plus on Clang/LLVM, CUDA 3D T1w MRI tumor segmentation, and OpenMat by Kush Chaitanya Kelaiya." />
+  <meta name="description" content="C-Plus on Clang/LLVM, Safe-C GCC plugin, CUDA 3D T1w MRI tumor segmentation, and OpenMat by Kush Chaitanya Kelaiya." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -37,6 +37,39 @@
         Optimizing existing compilers and languages, creating demand-based language features and custom languages with the help of AI, and building GPU-accelerated CUDA/OpenCL pipelines.
       </p>
     </header>
+
+    <article id="c-plus" class="detail-block">
+      <div class="detail-header">
+        <h2>C-Plus (<code>clang+</code> / <code>c+</code>) <span class="flagship-badge">Flagship</span></h2>
+        <span class="detail-meta">Clang / LLVM 23.1.7 · x86_64 · Dec 2026 · Team of 1</span>
+      </div>
+      <p class="detail-summary">
+        A custom systems programming language (<code>__CPLUS__ == 202612L</code>) built on top of C using Clang/LLVM 23.1.7, adding C++ features like templates, namespaces, <code>@embed</code> offset-0 struct composition, and <code>constexpr</code>/<code>consteval</code> while keeping core functionality close to C with seamless C/C++ ABI interoperability.
+      </p>
+      <ul class="spec-list">
+        <li><strong>Language Design &amp; Extensions:</strong> Project-based requirement understanding, expanding features of existing C-style languages on demand.</li>
+        <li><strong>Modern Ergonomics:</strong> Stack-array range-based <code>for</code>, structured bindings, <code>enum struct</code>/<code>enum class</code>, and <code>concept</code>/<code>requires</code>.</li>
+      </ul>
+      <pre class="code-block"><code>clang+ -fuse-ld=lld hello.c+ -lm -o hello
+./hello</code></pre>
+      <div class="project-links">
+        <a href="https://github.com/Kush-Kelaiya22/C-Plus" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+        <a href="https://kush-kelaiya22.github.io/C-Plus/" target="_blank" rel="noopener noreferrer">Full Docs ↗</a>
+        <a href="https://github.com/Kush-Kelaiya22/C-Plus/blob/main/SPEC.md" target="_blank" rel="noopener noreferrer">Language SPEC.md ↗</a>
+        <a href="https://github.com/Kush-Kelaiya22/C-Plus/releases" target="_blank" rel="noopener noreferrer">v1.0.0 Binaries ↗</a>
+      </div>
+
+      <div class="embed-box">
+        <div class="embed-header">
+          <span class="embed-url">Embedded Docs: kush-kelaiya22.github.io/C-Plus/</span>
+          <div class="embed-actions">
+            <button type="button" class="btn-nav embed-toggle" aria-controls="embed-c-plus" aria-expanded="true">Collapse</button>
+            <a href="https://kush-kelaiya22.github.io/C-Plus/" target="_blank" rel="noopener noreferrer">Open full tab ↗</a>
+          </div>
+        </div>
+        <iframe id="embed-c-plus" class="doc-embed" src="https://kush-kelaiya22.github.io/C-Plus/" title="C-Plus Documentation" loading="lazy" referrerpolicy="no-referrer"></iframe>
+      </div>
+    </article>
 
     <article id="safe-c" class="detail-block">
       <div class="detail-header">
@@ -104,39 +137,6 @@
       </div>
     </article>
 
-    <article id="c-plus" class="detail-block">
-      <div class="detail-header">
-        <h2>C-Plus (<code>clang+</code> / <code>c+</code>) <span class="flagship-badge">Flagship</span></h2>
-        <span class="detail-meta">Clang / LLVM 23.1.7 · x86_64 · Dec 2026 · Team of 1</span>
-      </div>
-      <p class="detail-summary">
-        A custom systems programming language (<code>__CPLUS__ == 202612L</code>) built on top of C using Clang/LLVM 23.1.7, adding C++ features like templates, namespaces, <code>@embed</code> offset-0 struct composition, and <code>constexpr</code>/<code>consteval</code> while keeping core functionality close to C with seamless C/C++ ABI interoperability.
-      </p>
-      <ul class="spec-list">
-        <li><strong>Language Design &amp; Extensions:</strong> Project-based requirement understanding, expanding features of existing C-style languages on demand.</li>
-        <li><strong>Modern Ergonomics:</strong> Stack-array range-based <code>for</code>, structured bindings, <code>enum struct</code>/<code>enum class</code>, and <code>concept</code>/<code>requires</code>.</li>
-      </ul>
-      <pre class="code-block"><code>clang+ -fuse-ld=lld hello.c+ -lm -o hello
-./hello</code></pre>
-      <div class="project-links">
-        <a href="https://github.com/Kush-Kelaiya22/C-Plus" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
-        <a href="https://kush-kelaiya22.github.io/C-Plus/" target="_blank" rel="noopener noreferrer">Full Docs ↗</a>
-        <a href="https://github.com/Kush-Kelaiya22/C-Plus/blob/main/SPEC.md" target="_blank" rel="noopener noreferrer">Language SPEC.md ↗</a>
-        <a href="https://github.com/Kush-Kelaiya22/C-Plus/releases" target="_blank" rel="noopener noreferrer">v1.0.0 Binaries ↗</a>
-      </div>
-
-      <div class="embed-box">
-        <div class="embed-header">
-          <span class="embed-url">Embedded Docs: kush-kelaiya22.github.io/C-Plus/</span>
-          <div class="embed-actions">
-            <button type="button" class="btn-nav embed-toggle" aria-controls="embed-c-plus" aria-expanded="true">Collapse</button>
-            <a href="https://kush-kelaiya22.github.io/C-Plus/" target="_blank" rel="noopener noreferrer">Open full tab ↗</a>
-          </div>
-        </div>
-        <iframe id="embed-c-plus" class="doc-embed" src="https://kush-kelaiya22.github.io/C-Plus/" title="C-Plus Documentation" loading="lazy" referrerpolicy="no-referrer"></iframe>
-      </div>
-    </article>
-
     <article id="cuda-mri" class="detail-block">
       <div class="detail-header">
         <h2>CUDA-Accelerated-T1w-Brain-Tumor-Segmentation <span class="flagship-badge">Flagship</span></h2>
@@ -158,7 +158,7 @@
     <article id="openmat" class="detail-block">
       <div class="detail-header">
         <h2>OpenMat: GPU-Accelerated MATLAB Alternative</h2>
-        <span class="detail-meta">C++20 · Eigen 3.4 · CUDA / OpenCL · GPL-3.0</span>
+        <span class="detail-meta">C++20 · Eigen 3.4 · CUDA / OpenCL · Dec 2026 · GPL-3.0</span>
       </div>
       <p class="detail-summary">
         Lightweight, high-performance open-source MATLAB alternative combining a column-major matrix engine, dynamic runtime GPU dispatch, 2D/3D interactive plotting, and a dockable desktop IDE.
