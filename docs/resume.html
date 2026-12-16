@@ -20,6 +20,7 @@
         <a href="./compilers.html">Compilers</a>
         <a href="./projects.html">Projects</a>
         <a href="./resume.html" aria-current="page">Resume</a>
+        <button type="button" class="btn-nav" id="theme-toggle" aria-label="Toggle color theme">Dark</button>
         <button type="button" class="btn-nav" id="print-btn">Print / PDF</button>
       </div>
     </div>
@@ -52,7 +53,7 @@
     </section>
 
     <section class="section" aria-labelledby="edu-heading">
-      <h2 id="edu-heading" class="section-title"><span class="section-index">02 /</span> Education</h2>
+      <h2 id="edu-heading" class="section-title"><span class="section-index">02 /</span> Education &amp; Coursework</h2>
       <div class="table-wrap">
         <table class="spec-table">
           <thead>
@@ -68,7 +69,7 @@
               <td>Pursuing</td>
               <td>Bachelor of Technology in Computer Science and Engineering</td>
               <td>Ahmedabad University (School of Engineering and Applied Science)</td>
-              <td><strong>3.59 / 4</strong> CGPA</td>
+              <td><strong>3.64 / 4</strong> CGPA</td>
             </tr>
             <tr>
               <td>2024</td>
@@ -84,6 +85,16 @@
             </tr>
           </tbody>
         </table>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Embedded &amp; Hardware Coursework</h3>
+          <p>Intro to Embedded Systems (3.7), Computer Org. &amp; Architecture (4.0), Digital Logic with HDL (4.0), Sensors, Instruments &amp; Experimentation (4.0), Electric &amp; Magnetic Circuits (3.7), Digital Electronics &amp; Microprocessors (4.0)</p>
+        </div>
+        <div class="skill-group">
+          <h3>Core CSE Coursework</h3>
+          <p>Adv. Computer Arithmetic, Theory of Computing (4.0), Operating Systems (3.3), Digital Image Processing (3.3), Design &amp; Analysis of Algorithms (4.0), Data Structures (3.7), Discrete Math (4.0), OOP (3.7)</p>
+        </div>
       </div>
     </section>
 
@@ -152,6 +163,26 @@
 
       <div class="resume-entry">
         <div class="resume-entry-head">
+          <span>RISC-Processor &amp; Two-Pass Assembler <span class="resume-entry-sub">· Ahmedabad University (CSE302) · Team: 5 · Jan–Apr 2026</span></span>
+          <a href="./embedded.html#risc-processor" class="resume-entry-sub">embedded.html#risc-processor</a>
+        </div>
+        <ul class="spec-list">
+          <li>Designed a custom RISC datapath and control unit in Verilog HDL with a simulation testbench and a custom C++ two-pass assembler; verified end-to-end instruction execution in ModelSim.</li>
+        </ul>
+      </div>
+
+      <div class="resume-entry">
+        <div class="resume-entry-head">
+          <span>Safe-C <span class="resume-entry-sub">· Personal · Team: 1 · Nov 2026</span></span>
+          <a href="./compilers.html#safe-c" class="resume-entry-sub">compilers.html#safe-c</a>
+        </div>
+        <ul class="spec-list">
+          <li>Built a native GCC/G++ plugin (C++20, CMake) adding compile-time checks for double-free, use-after-free, and unfreed heap allocations while keeping standard C/C++ architecture.</li>
+        </ul>
+      </div>
+
+      <div class="resume-entry">
+        <div class="resume-entry-head">
           <span>C-Plus (C+) <span class="resume-entry-sub">· Personal · Team: 1 · Dec 2026</span></span>
           <a href="./compilers.html#c-plus" class="resume-entry-sub">compilers.html#c-plus</a>
         </div>
@@ -168,26 +199,6 @@
         <ul class="spec-list">
           <li>Built an automated GPU-accelerated 3D T1w MRI (<code>.nii.gz</code>) tumor detection and segmentation pipeline using tumor-free MRI scans as an atlas-based healthy-tissue baseline without ground-truth labels.</li>
           <li>Paired canonical spatial alignment in Python/NumPy with CUDA C++ kernels and morphological refinement to estimate tumor volume, location, and brain region with multi-panel axial slice visualization.</li>
-        </ul>
-      </div>
-
-      <div class="resume-entry">
-        <div class="resume-entry-head">
-          <span>Safe-C <span class="resume-entry-sub">· Personal · Team: 1 · Nov 2026</span></span>
-          <a href="./compilers.html#safe-c" class="resume-entry-sub">compilers.html#safe-c</a>
-        </div>
-        <ul class="spec-list">
-          <li>Built a native GCC/G++ plugin (C++20, CMake) adding compile-time checks for double-free, use-after-free, and unfreed heap allocations while keeping standard C/C++ architecture.</li>
-        </ul>
-      </div>
-
-      <div class="resume-entry">
-        <div class="resume-entry-head">
-          <span>RISC-Processor &amp; Two-Pass Assembler <span class="resume-entry-sub">· Ahmedabad University (CSE302) · Team: 5 · Jan–Apr 2026</span></span>
-          <a href="./embedded.html#risc-processor" class="resume-entry-sub">embedded.html#risc-processor</a>
-        </div>
-        <ul class="spec-list">
-          <li>Designed a custom RISC datapath and control unit in Verilog HDL with a simulation testbench and a custom C++ two-pass assembler; verified end-to-end instruction execution in ModelSim.</li>
         </ul>
       </div>
 
