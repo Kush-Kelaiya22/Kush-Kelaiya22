@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Kush Kelaiya</title>
+  <meta name="description" content="Printable resume and curriculum vitae of Kush Kelaiya — Embedded Systems, Compiler Optimization, and Language Design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="./index.html">kush-kelaiya22</a>
+      <div class="nav-links">
+        <a href="./index.html">Overview</a>
+        <a href="./embedded.html">Embedded</a>
+        <a href="./compilers.html">Compilers</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./resume.html" aria-current="page">Resume</a>
+        <button type="button" class="btn-nav" id="theme-toggle" aria-label="Toggle color theme">Dark</button>
+        <button type="button" class="btn-nav" id="print-btn">Print / PDF</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="./index.html">Overview</a> / <span>Resume</span>
+    </div>
+
+    <header class="masthead">
+      <div>
+        <h1>Kush Kelaiya</h1>
+        <p class="masthead-subtitle">Embedded Systems · Compiler Optimization · Language Design</p>
+        <p class="masthead-loc">Ahmedabad University · India</p>
+      </div>
+      <div class="masthead-links">
+        <a href="mailto:kelaiyakush@gmail.com">kelaiyakush@gmail.com</a>
+        <a href="https://github.com/Kush-Kelaiya22" target="_blank" rel="noopener noreferrer">github.com/Kush-Kelaiya22</a>
+        <a href="https://www.linkedin.com/in/kush-kelaiya-920345322/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="summary-heading">
+      <h2 id="summary-heading" class="section-title"><span class="section-index">01 /</span> Summary</h2>
+      <p class="overview-text">
+        Computer Science &amp; Engineering student at Ahmedabad University pursuing Embedded Systems as my primary path—working across microcontrollers, firmware, computer architecture, and hardware-software co-design. Alongside embedded engineering, I focus on optimizing existing compilers and languages, as well as creating demand-based language features and custom languages with the help of AI.
+      </p>
+    </section>
+
+    <section class="section" aria-labelledby="edu-heading">
+      <h2 id="edu-heading" class="section-title"><span class="section-index">02 /</span> Education</h2>
+      <div class="edu-item">
+        <div>
+          <div class="edu-school">Ahmedabad University</div>
+          <div class="edu-detail">Computer Science &amp; Engineering · Coursework: CSE302 Computer Architecture, CSE400 Probability in Computing</div>
+        </div>
+        <div class="edu-loc">Ahmedabad, India</div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="section-title"><span class="section-index">03 /</span> Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Embedded &amp; Hardware</h3>
+          <p>Microcontrollers, Firmware, EEPROM/Flash, RISC Architecture, Hardware Emulation</p>
+        </div>
+        <div class="skill-group">
+          <h3>Compilers &amp; Languages</h3>
+          <p>GCC Plugins (GIMPLE/AST), Clang/LLVM 23, Static &amp; Typestate Analysis, MinGW-w64</p>
+        </div>
+        <div class="skill-group">
+          <h3>Core Languages</h3>
+          <p>C, C++20/23, Verilog HDL, Python, Lua, LLVM IR</p>
+        </div>
+        <div class="skill-group">
+          <h3>Compute &amp; Tooling</h3>
+          <p>CUDA, OpenCL, Eigen 3.4, Dear ImGui, ImPlot, serialib</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="exp-projects-heading">
+      <h2 id="exp-projects-heading" class="section-title"><span class="section-index">04 /</span> Engineering Projects</h2>
+
+      <div class="resume-entry">
+        <div class="resume-entry-head">
+          <span>RISC-Processor &amp; Two-Pass Assembler <span class="resume-entry-sub">(Verilog HDL, C++)</span></span>
+          <a href="./embedded.html#risc-processor" class="resume-entry-sub">embedded.html#risc-processor</a>
+        </div>
+        <ul class="spec-list">
+          <li>Designed modular RISC datapath and control unit in Verilog (<code>processor.v</code>, <code>subcomponents.v</code>) with a simulation testbench (<code>testbench.v</code>).</li>
+          <li>Built a native C++ two-pass assembler (lexer, parser, binary/hex encoder) to compile custom assembly programs for the processor.</li>
+        </ul>
+      </div>
+
+      <div class="resume-entry">
+        <div class="resume-entry-head">
+          <span>EEPROM_Reader_Writer <span class="resume-entry-sub">(C++, Microcontrollers)</span></span>
+          <a href="./embedded.html#eeprom" class="resume-entry-sub">embedded.html#eeprom</a>
+        </div>
+        <ul class="spec-list">
+          <li>Developed host-PC and microcontroller utility using <code>serialib</code> to flash binary images onto EEPROM/flash chips and read chip contents back to disk.</li>
+        </ul>
+      </div>
+
+      <div class="resume-entry">
+        <div class="resume-entry-head">
+          <span>Safe-C <span class="resume-entry-sub">(C++20, GCC/G++ Plugin, AGPL-3.0)</span></span>
+          <a href="./compilers.html#safe-c" class="resume-entry-sub">compilers.html#safe-c</a>
+        </div>
+        <ul class="spec-list">
+          <li>Built a native compile-time memory safety plugin for GCC/G++ (&gt;= 4.5.0) using GIMPLE RPO and AST/token passes with zero runtime overhead by default.</li>
+          <li>Preserves standard C11/C17 and C++20 raw pointers and pointer arithmetic without requiring codebase rewrites.</li>
+        </ul>
+      </div>
+
+      <div class="resume-entry">
+        <div class="resume-entry-head">
+          <span>C-Plus (<code>clang+</code>) <span class="resume-entry-sub">(Clang/LLVM 23.1.7, x86_64)</span></span>
+          <a href="./compilers.html#c-plus" class="resume-entry-sub">compilers.html#c-plus</a>
+        </div>
+        <ul class="spec-list">
+          <li>Implemented a systems programming language on Clang/LLVM 23.1.7 featuring <code>@embed</code> offset-0 struct composition, <code>constexpr</code>/<code>consteval</code>, concepts, and C/C++ ABI interoperability.</li>
+        </ul>
+      </div>
+
+      <div class="resume-entry">
+        <div class="resume-entry-head">
+          <span>OpenMat <span class="resume-entry-sub">(C++20, CUDA/OpenCL, Eigen, ImGui)</span></span>
+          <a href="./compilers.html#openmat" class="resume-entry-sub">compilers.html#openmat</a>
+        </div>
+        <ul class="spec-list">
+          <li>Architected a modular open-source MATLAB alternative with Eigen 3.4, dynamic CUDA/OpenCL GPU dispatch, 2D/3D plotting, and a Dear ImGui desktop IDE.</li>
+        </ul>
+      </div>
+
+      <div class="resume-entry">
+        <div class="resume-entry-head">
+          <span>GameBoy Emulator <span class="resume-entry-sub">(C++23, MIT)</span></span>
+          <a href="./embedded.html#gameboy" class="resume-entry-sub">embedded.html#gameboy</a>
+        </div>
+        <ul class="spec-list">
+          <li>Implemented a GameBoy hardware emulator from scratch in C++23 covering CPU, GPU, and audio subsystems.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>Kush Kelaiya · Resume</span>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./embedded.html">Embedded</a>
+        <a href="./compilers.html">Compilers</a>
+        <a href="./projects.html">Projects</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compilers, Languages &amp; Compute — Kush Kelaiya</title>
+  <meta name="description" content="Compiler optimization, Safe-C GCC plugin, C-Plus LLVM language, and OpenMat GPU compute engine by Kush Kelaiya." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="./index.html">kush-kelaiya22</a>
+      <div class="nav-links">
+        <a href="./index.html">Overview</a>
+        <a href="./embedded.html">Embedded</a>
+        <a href="./compilers.html" aria-current="page">Compilers</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./resume.html" class="hide-mobile">Resume</a>
+        <button type="button" class="btn-nav" id="theme-toggle" aria-label="Toggle color theme">Dark</button>
+        <button type="button" class="btn-nav" id="print-btn">Print / PDF</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="./index.html">Overview</a> / <span>Compilers, Languages &amp; Compute</span>
+    </div>
+
+    <header class="page-header">
+      <h1>Compilers, Languages &amp; Compute</h1>
+      <p class="page-lead">
+        Optimizing existing compilers and languages, and creating demand-based language features and custom languages with the help of AI.
+      </p>
+    </header>
+
+    <article id="safe-c" class="detail-block">
+      <div class="detail-header">
+        <h2>Safe-C: Native GCC &amp; G++ Memory Safety Plugin</h2>
+        <span class="detail-meta">C++20 · GCC &gt;= 4.5.0 · AGPL-3.0</span>
+      </div>
+      <p class="detail-summary">
+        Compile-time memory safety plugin and companion toolchain addon for GCC and G++ across Windows MinGW, Linux, and macOS. It halts compilation before memory-unsafe binaries can be produced—supporting standard raw pointers, pointer arithmetic, <code>malloc</code>/<code>free</code>, and <code>new</code>/<code>delete</code> without language subsetting or wrapper scripts.
+      </p>
+
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>Safe-C (GCC / G++ Plugin)</th>
+              <th>Rust</th>
+              <th>Sanitizers (ASan / UBSan)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Codebase changes</strong></td>
+              <td>Zero rewrite; compiles existing C11/C17 &amp; C++20 code</td>
+              <td>Requires rewriting or wrapping C ABI in <code>unsafe</code></td>
+              <td>Zero rewrite (recompilation flags only)</td>
+            </tr>
+            <tr>
+              <td><strong>Pointers &amp; aliasing</strong></td>
+              <td>Allows aliasing raw pointers &amp; arithmetic while preserving base offset <code>0</code></td>
+              <td>Enforces strict single mutable borrow (<code>&amp;mut</code>) rules</td>
+              <td>Allows raw pointers; checks happen at runtime</td>
+            </tr>
+            <tr>
+              <td><strong>When bugs fail</strong></td>
+              <td><strong>Compile time</strong> (GCC GIMPLE RPO + AST/token pass)</td>
+              <td><strong>Compile time</strong> (borrow checker + type system)</td>
+              <td><strong>Runtime</strong> (only on executed test paths)</td>
+            </tr>
+            <tr>
+              <td><strong>Runtime overhead</strong></td>
+              <td><strong>Zero</strong> by default (optional <code>libsafe_c_rt</code>)</td>
+              <td>Zero (compile-time checks)</td>
+              <td>~2x CPU &amp; high shadow-memory usage</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="project-links">
+        <a href="https://github.com/Kush-Kelaiya22/Safe-C" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+        <a href="https://kush-kelaiya22.github.io/Safe-C/" target="_blank" rel="noopener noreferrer">Full Specification ↗</a>
+      </div>
+
+      <div class="embed-box">
+        <div class="embed-header">
+          <span class="embed-url">Embedded Docs: kush-kelaiya22.github.io/Safe-C/</span>
+          <div class="embed-actions">
+            <button type="button" class="btn-nav embed-toggle" aria-controls="embed-safe-c" aria-expanded="true">Collapse</button>
+            <a href="https://kush-kelaiya22.github.io/Safe-C/" target="_blank" rel="noopener noreferrer">Open full tab ↗</a>
+          </div>
+        </div>
+        <iframe id="embed-safe-c" class="doc-embed" src="https://kush-kelaiya22.github.io/Safe-C/" title="Safe-C Documentation" loading="lazy" referrerpolicy="no-referrer"></iframe>
+      </div>
+    </article>
+
+    <article id="c-plus" class="detail-block">
+      <div class="detail-header">
+        <h2>C-Plus (<code>clang+</code> / <code>c+</code>)</h2>
+        <span class="detail-meta">Clang / LLVM 23.1.7 · x86_64</span>
+      </div>
+      <p class="detail-summary">
+        Systems programming language (<code>__CPLUS__ == 202612L</code>) built on Clang/LLVM 23.1.7 targeting <code>x86_64</code>, extending C-family ergonomics with zero-overhead abstractions and seamless C/C++ ABI interoperability.
+      </p>
+      <ul class="spec-list">
+        <li><strong>Language Features:</strong> <code>@embed</code> offset-0 struct composition, <code>namespace</code>/<code>using</code>, <code>enum struct</code>/<code>enum class</code>, <code>constexpr</code>/<code>constinit</code>/<code>consteval</code>.</li>
+        <li><strong>Modern Ergonomics:</strong> Stack-array range-based <code>for</code>, structured bindings, and <code>concept</code>/<code>requires</code>/templates.</li>
+      </ul>
+      <pre class="code-block"><code>clang+ -fuse-ld=lld hello.c+ -lm -o hello
+./hello</code></pre>
+      <div class="project-links">
+        <a href="https://github.com/Kush-Kelaiya22/C-Plus" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+        <a href="https://github.com/Kush-Kelaiya22/C-Plus/blob/main/SPEC.md" target="_blank" rel="noopener noreferrer">Language SPEC.md ↗</a>
+        <a href="https://github.com/Kush-Kelaiya22/C-Plus/releases" target="_blank" rel="noopener noreferrer">v1.0.0 Binaries ↗</a>
+      </div>
+    </article>
+
+    <article id="openmat" class="detail-block">
+      <div class="detail-header">
+        <h2>OpenMat: GPU-Accelerated MATLAB Alternative</h2>
+        <span class="detail-meta">C++20 · Eigen 3.4 · CUDA / OpenCL · GPL-3.0</span>
+      </div>
+      <p class="detail-summary">
+        Lightweight, high-performance open-source MATLAB alternative combining a column-major matrix engine, dynamic runtime GPU dispatch, 2D/3D interactive plotting, and a dockable desktop IDE.
+      </p>
+      <ul class="spec-list">
+        <li><strong>Modular Architecture:</strong> <code>openmat_backend</code> (dynamic OpenCL/CUDA/DXGI detection), <code>openmat_core</code> (Eigen 3.4 column-major engine, implicit expansion, regex, <code>.omat</code> persistence), <code>omat</code> CLI, and Dear ImGui/ImPlot/GLFW IDE subsystems.</li>
+        <li><strong>Compute &amp; Visualization:</strong> Supports <code>eig</code>, <code>svd</code>, <code>kron</code>, anonymous functions, 2D/3D plots (<code>surf</code>, <code>mesh</code>, <code>fplot</code>), and FFmpeg/WMF media export.</li>
+      </ul>
+      <div class="project-links">
+        <a href="https://github.com/Kush-Kelaiya22/OpenMat" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+        <a href="https://kush-kelaiya22.github.io/OpenMat/" target="_blank" rel="noopener noreferrer">Full Docs ↗</a>
+        <a href="https://github.com/Kush-Kelaiya22/OpenMat/releases" target="_blank" rel="noopener noreferrer">Releases ↗</a>
+      </div>
+
+      <div class="embed-box">
+        <div class="embed-header">
+          <span class="embed-url">Embedded Docs: kush-kelaiya22.github.io/OpenMat/</span>
+          <div class="embed-actions">
+            <button type="button" class="btn-nav embed-toggle" aria-controls="embed-openmat" aria-expanded="true">Collapse</button>
+            <a href="https://kush-kelaiya22.github.io/OpenMat/" target="_blank" rel="noopener noreferrer">Open full tab ↗</a>
+          </div>
+        </div>
+        <iframe id="embed-openmat" class="doc-embed" src="https://kush-kelaiya22.github.io/OpenMat/" title="OpenMat Documentation" loading="lazy" referrerpolicy="no-referrer"></iframe>
+      </div>
+    </article>
+
+    <footer class="site-footer">
+      <span>Kush Kelaiya · Compilers &amp; Languages</span>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./embedded.html">← Embedded</a>
+        <a href="./projects.html">All Projects</a>
+        <a href="./resume.html">Resume</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>

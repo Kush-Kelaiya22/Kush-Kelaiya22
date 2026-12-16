@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Embedded Systems &amp; Hardware — Kush Kelaiya</title>
+  <meta name="description" content="Embedded systems, Verilog RISC processor design, C++ assembler, EEPROM programmer, and GameBoy emulation by Kush Kelaiya." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="./index.html">kush-kelaiya22</a>
+      <div class="nav-links">
+        <a href="./index.html">Overview</a>
+        <a href="./embedded.html" aria-current="page">Embedded</a>
+        <a href="./compilers.html">Compilers</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./resume.html" class="hide-mobile">Resume</a>
+        <button type="button" class="btn-nav" id="theme-toggle" aria-label="Toggle color theme">Dark</button>
+        <button type="button" class="btn-nav" id="print-btn">Print / PDF</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="./index.html">Overview</a> / <span>Embedded Systems &amp; Hardware</span>
+    </div>
+
+    <header class="page-header">
+      <h1>Embedded Systems &amp; Hardware</h1>
+      <p class="page-lead">
+        Hardware-software co-design, digital logic in Verilog HDL, microcontroller host tooling, and low-level system emulation.
+      </p>
+    </header>
+
+    <article id="risc-processor" class="detail-block">
+      <div class="detail-header">
+        <h2>RISC-Processor &amp; Two-Pass Assembler</h2>
+        <span class="detail-meta">Verilog HDL · C++ · CSE302</span>
+      </div>
+      <p class="detail-summary">
+        A complete hardware-software co-design project implementing a custom RISC processor in Verilog HDL alongside a dedicated two-pass assembler written in C++ to translate custom assembly programs into machine code executable on the hardware design.
+      </p>
+      <ul class="spec-list">
+        <li><strong>Modular Verilog Architecture:</strong> Clean separation between top-level interconnects (<code>processor.v</code>) and core blocks (<code>subcomponents.v</code>) including ALU, Register File, Program Counter, Instruction/Data Memory, and Control Unit.</li>
+        <li><strong>Two-Pass C++ Assembler:</strong> Custom lexer, instruction parser, and binary/hex encoder built via <code>Makefile</code> (<code>Assembler/src/main.cpp</code>, <code>parser.hpp</code>).</li>
+        <li><strong>Verification:</strong> Functional simulation testbench (<code>testbench.v</code>) for validating instruction execution across the datapath.</li>
+      </ul>
+      <pre class="code-block"><code>RISC-Processor/
+├── Assembler/
+│   ├── Makefile                  # Build configuration for the C++ assembler
+│   └── src/
+│       ├── main.cpp              # Entry point and file I/O handling
+│       └── parser.hpp            # Lexer, instruction parser, and binary/hex encoder
+└── Verilog Implementation/
+    ├── processor.v               # Top-level RISC processor module
+    ├── subcomponents.v           # Datapath &amp; control (ALU, RegFile, Control Unit)
+    └── testbench.v               # Simulation testbench for functional verification</code></pre>
+      <div class="project-links">
+        <a href="https://github.com/Kush-Kelaiya22/RISC-Processor" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+        <a href="https://github.com/Kush-Kelaiya22/RISC-Processor/tree/main/Verilog%20Implementation" target="_blank" rel="noopener noreferrer">Verilog Source ↗</a>
+        <a href="https://github.com/Kush-Kelaiya22/RISC-Processor/tree/main/Assembler" target="_blank" rel="noopener noreferrer">Assembler Source ↗</a>
+      </div>
+    </article>
+
+    <article id="eeprom" class="detail-block">
+      <div class="detail-header">
+        <h2>EEPROM_Reader_Writer</h2>
+        <span class="detail-meta">C++ · Microcontroller · Serial I/O</span>
+      </div>
+      <p class="detail-summary">
+        Microcontroller and host-PC utility enabling direct binary flashing onto EEPROM and flash memory chips, as well as reading chip contents back to the host machine over serial communication.
+      </p>
+      <ul class="spec-list">
+        <li><strong>Host-to-Chip Transfer:</strong> Streams binary payloads between PC storage and microcontroller-attached EEPROM/flash memory.</li>
+        <li><strong>Serial Transport:</strong> Built on <code>serialib</code> for cross-platform serial port communication between the host utility and microcontroller firmware.</li>
+      </ul>
+      <div class="project-links">
+        <a href="https://github.com/Kush-Kelaiya22/EEPROM_Reader_Writer" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+        <a href="https://github.com/imabot2/serialib" target="_blank" rel="noopener noreferrer">serialib Dependency ↗</a>
+      </div>
+    </article>
+
+    <article id="gameboy" class="detail-block">
+      <div class="detail-header">
+        <h2>GameBoy Emulator</h2>
+        <span class="detail-meta">C++23 · Hardware Emulation · MIT</span>
+      </div>
+      <p class="detail-summary">
+        Original GameBoy hardware emulator written from scratch in modern C++23, targeting accurate CPU, GPU, and sound system emulation for standard GameBoy ROMs.
+      </p>
+      <ul class="spec-list">
+        <li><strong>Modern C++23 Build:</strong> Targets GCC (<code>-std=c++23</code>), Clang (<code>-std=c++23</code>), and MSVC (<code>/std:c++23</code>) on Windows.</li>
+        <li><strong>Hardware Subsystems:</strong> Models CPU instruction execution, graphics rendering pipeline, and audio output referencing the GameBoy Pan Docs architecture specification.</li>
+      </ul>
+      <div class="project-links">
+        <a href="https://github.com/Kush-Kelaiya22/GameBoy" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+        <a href="https://gbdev.io/pandocs/" target="_blank" rel="noopener noreferrer">GameBoy Pan Docs Reference ↗</a>
+      </div>
+    </article>
+
+    <footer class="site-footer">
+      <span>Kush Kelaiya · Embedded Systems</span>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./compilers.html">Compilers →</a>
+        <a href="./projects.html">All Projects</a>
+        <a href="./resume.html">Resume</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Archive — Kush Kelaiya</title>
+  <meta name="description" content="Complete project archive of Kush Kelaiya across embedded systems, hardware, compilers, numerical computing, and tooling." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="./index.html">kush-kelaiya22</a>
+      <div class="nav-links">
+        <a href="./index.html">Overview</a>
+        <a href="./embedded.html">Embedded</a>
+        <a href="./compilers.html">Compilers</a>
+        <a href="./projects.html" aria-current="page">Projects</a>
+        <a href="./resume.html" class="hide-mobile">Resume</a>
+        <button type="button" class="btn-nav" id="theme-toggle" aria-label="Toggle color theme">Dark</button>
+        <button type="button" class="btn-nav" id="print-btn">Print / PDF</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="./index.html">Overview</a> / <span>Projects</span>
+    </div>
+
+    <header class="page-header">
+      <h1>Project Archive</h1>
+      <p class="page-lead">
+        Complete index of public repositories across embedded systems, hardware design, compilers, scientific computing, and developer tooling.
+      </p>
+    </header>
+
+    <section class="section" aria-labelledby="archive-heading">
+      <div class="section-header">
+        <h2 id="archive-heading" class="section-title"><span class="section-index">01 /</span> All Repositories</h2>
+        <div class="filter-group" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="embedded" aria-pressed="false">Embedded &amp; Hardware</button>
+          <button type="button" class="filter-btn" data-filter="compilers" aria-pressed="false">Compilers &amp; Systems</button>
+          <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Tools &amp; Research</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="embedded">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">EEPROM_Reader_Writer</h3>
+              <span class="project-lang">C++</span>
+            </div>
+            <p class="project-desc">
+              Microcontroller host utility using <code>serialib</code> to flash binary files onto EEPROM/flash chips and dump chip contents back to a PC.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">Embedded</span>
+              <span class="tag">Firmware</span>
+            </div>
+            <div class="project-links">
+              <a href="./embedded.html#eeprom">Details</a>
+              <a href="https://github.com/Kush-Kelaiya22/EEPROM_Reader_Writer" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="embedded">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">RISC-Processor</h3>
+              <span class="project-lang">Verilog + C++</span>
+            </div>
+            <p class="project-desc">
+              Custom RISC processor in Verilog HDL (ALU, RegFile, Control Unit, Testbench) paired with a C++ two-pass assembler for CSE302.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">Verilog</span>
+              <span class="tag">Architecture</span>
+            </div>
+            <div class="project-links">
+              <a href="./embedded.html#risc-processor">Details</a>
+              <a href="https://github.com/Kush-Kelaiya22/RISC-Processor" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="compilers">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">Safe-C</h3>
+              <span class="project-lang">C++20 · AGPL-3.0</span>
+            </div>
+            <p class="project-desc">
+              Native compile-time memory safety plugin for GCC and G++ using GIMPLE RPO and AST/token passes with zero runtime overhead by default.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">GCC Plugin</span>
+              <span class="tag">Typestate</span>
+            </div>
+            <div class="project-links">
+              <a href="./compilers.html#safe-c">Details &amp; Docs</a>
+              <a href="https://github.com/Kush-Kelaiya22/Safe-C" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="compilers">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">C-Plus</h3>
+              <span class="project-lang">Clang / LLVM 23</span>
+            </div>
+            <p class="project-desc">
+              Systems language (<code>clang+</code>) targeting <code>x86_64</code> with <code>@embed</code>, <code>constexpr</code>/<code>consteval</code>, concepts, and C/C++ ABI interop.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">LLVM</span>
+              <span class="tag">Compilers</span>
+            </div>
+            <div class="project-links">
+              <a href="./compilers.html#c-plus">Details</a>
+              <a href="https://github.com/Kush-Kelaiya22/C-Plus" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="embedded">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">GameBoy</h3>
+              <span class="project-lang">C++23 · MIT</span>
+            </div>
+            <p class="project-desc">
+              GameBoy hardware emulator written from scratch in C++23 covering CPU, GPU, and audio subsystems for standard ROMs.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">Emulation</span>
+              <span class="tag">C++23</span>
+            </div>
+            <div class="project-links">
+              <a href="./embedded.html#gameboy">Details</a>
+              <a href="https://github.com/Kush-Kelaiya22/GameBoy" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="compilers">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">OpenMat</h3>
+              <span class="project-lang">C++20 · GPL-3.0</span>
+            </div>
+            <p class="project-desc">
+              GPU-accelerated open-source MATLAB alternative using Eigen 3.4, dynamic OpenCL/CUDA kernels, Dear ImGui, and ImPlot.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">CUDA</span>
+              <span class="tag">OpenCL</span>
+              <span class="tag">Eigen</span>
+            </div>
+            <div class="project-links">
+              <a href="./compilers.html#openmat">Details &amp; Docs</a>
+              <a href="https://github.com/Kush-Kelaiya22/OpenMat" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="tools">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">Finance-and-Risk-Analysis</h3>
+              <span class="project-lang">Python · Jupyter</span>
+            </div>
+            <p class="project-desc">
+              CSE400 Probability in Computing project modeling financial risk with probability and algorithms; led Concept Map, GitHub, and project management.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">CSE400</span>
+              <span class="tag">Algorithms</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kush-Kelaiya22/Finance-and-Risk-Analysis" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="tools">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">ship-at-sea.nvim</h3>
+              <span class="project-lang">Lua · Neovim</span>
+            </div>
+            <p class="project-desc">
+              High-contrast matte-black Vim/Neovim and NvChad (<code>base46</code>) colorscheme ported from Sailor At Sea.
+            </p>
+            <div class="swatch-grid" aria-label="ship-at-sea color palette swatches">
+              <span class="swatch"><span class="swatch-dot" style="background:#070707"></span>#070707</span>
+              <span class="swatch"><span class="swatch-dot" style="background:#f07e1b"></span>#f07e1b</span>
+              <span class="swatch"><span class="swatch-dot" style="background:#ea6962"></span>#ea6962</span>
+              <span class="swatch"><span class="swatch-dot" style="background:#a9b665"></span>#a9b665</span>
+              <span class="swatch"><span class="swatch-dot" style="background:#7daea3"></span>#7daea3</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">Neovim</span>
+              <span class="tag">base46</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kush-Kelaiya22/ship-at-sea.nvim" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>Kush Kelaiya · Project Archive</span>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./embedded.html">Embedded</a>
+        <a href="./compilers.html">Compilers</a>
+        <a href="./resume.html">Resume</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>
