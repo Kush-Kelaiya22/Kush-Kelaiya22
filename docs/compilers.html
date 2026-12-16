@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Compilers, Languages &amp; Compute — Kush Kelaiya</title>
-  <meta name="description" content="Compiler optimization, Safe-C GCC plugin, C-Plus LLVM language, and OpenMat GPU compute engine by Kush Kelaiya." />
+  <title>Compilers, Languages &amp; GPU Compute — Kush Chaitanya Kelaiya</title>
+  <meta name="description" content="Safe-C GCC plugin, C-Plus on Clang/LLVM, CUDA 3D T1w MRI tumor segmentation, and OpenMat by Kush Chaitanya Kelaiya." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -28,23 +28,23 @@
 
   <main class="container">
     <div class="breadcrumb">
-      <a href="./index.html">Overview</a> / <span>Compilers, Languages &amp; Compute</span>
+      <a href="./index.html">Overview</a> / <span>Compilers, Languages &amp; GPU Compute</span>
     </div>
 
     <header class="page-header">
-      <h1>Compilers, Languages &amp; Compute</h1>
+      <h1>Compilers, Languages &amp; GPU Compute</h1>
       <p class="page-lead">
-        Optimizing existing compilers and languages, and creating demand-based language features and custom languages with the help of AI.
+        Optimizing existing compilers and languages, creating demand-based language features and custom languages with the help of AI, and building GPU-accelerated CUDA/OpenCL pipelines.
       </p>
     </header>
 
     <article id="safe-c" class="detail-block">
       <div class="detail-header">
         <h2>Safe-C: Native GCC &amp; G++ Memory Safety Plugin <span class="flagship-badge">Flagship</span></h2>
-        <span class="detail-meta">C++20 · GCC &gt;= 4.5.0 · AGPL-3.0</span>
+        <span class="detail-meta">C++20 · GCC &gt;= 4.5.0 · CMake · Nov 2026 · Team of 1</span>
       </div>
       <p class="detail-summary">
-        Compile-time memory safety plugin and companion toolchain addon for GCC and G++ across Windows MinGW, Linux, and macOS. It halts compilation before memory-unsafe binaries can be produced—supporting standard raw pointers, pointer arithmetic, <code>malloc</code>/<code>free</code>, and <code>new</code>/<code>delete</code> without language subsetting or wrapper scripts.
+        A memory-safe extension for the GNU Compiler Collection toolchain that adds compile-time checking for memory bugs—specifically <strong>double-free</strong>, <strong>use-after-free</strong>, and <strong>unfreed heap allocations</strong>—while preserving standard C/C++ architecture, raw pointers, and pointer arithmetic with zero runtime overhead by default.
       </p>
 
       <div class="table-wrap">
@@ -107,14 +107,14 @@
     <article id="c-plus" class="detail-block">
       <div class="detail-header">
         <h2>C-Plus (<code>clang+</code> / <code>c+</code>) <span class="flagship-badge">Flagship</span></h2>
-        <span class="detail-meta">Clang / LLVM 23.1.7 · x86_64</span>
+        <span class="detail-meta">Clang / LLVM 23.1.7 · x86_64 · Dec 2026 · Team of 1</span>
       </div>
       <p class="detail-summary">
-        Systems programming language (<code>__CPLUS__ == 202612L</code>) built on Clang/LLVM 23.1.7 targeting <code>x86_64</code>, extending C-family ergonomics with zero-overhead abstractions and seamless C/C++ ABI interoperability.
+        A custom systems programming language (<code>__CPLUS__ == 202612L</code>) built on top of C using Clang/LLVM 23.1.7, adding C++ features like templates, namespaces, <code>@embed</code> offset-0 struct composition, and <code>constexpr</code>/<code>consteval</code> while keeping core functionality close to C with seamless C/C++ ABI interoperability.
       </p>
       <ul class="spec-list">
-        <li><strong>Language Features:</strong> <code>@embed</code> offset-0 struct composition, <code>namespace</code>/<code>using</code>, <code>enum struct</code>/<code>enum class</code>, <code>constexpr</code>/<code>constinit</code>/<code>consteval</code>.</li>
-        <li><strong>Modern Ergonomics:</strong> Stack-array range-based <code>for</code>, structured bindings, and <code>concept</code>/<code>requires</code>/templates.</li>
+        <li><strong>Language Design &amp; Extensions:</strong> Project-based requirement understanding, expanding features of existing C-style languages on demand.</li>
+        <li><strong>Modern Ergonomics:</strong> Stack-array range-based <code>for</code>, structured bindings, <code>enum struct</code>/<code>enum class</code>, and <code>concept</code>/<code>requires</code>.</li>
       </ul>
       <pre class="code-block"><code>clang+ -fuse-ld=lld hello.c+ -lm -o hello
 ./hello</code></pre>
@@ -123,6 +123,21 @@
         <a href="https://github.com/Kush-Kelaiya22/C-Plus/blob/main/SPEC.md" target="_blank" rel="noopener noreferrer">Language SPEC.md ↗</a>
         <a href="https://github.com/Kush-Kelaiya22/C-Plus/releases" target="_blank" rel="noopener noreferrer">v1.0.0 Binaries ↗</a>
       </div>
+    </article>
+
+    <article id="cuda-mri" class="detail-block">
+      <div class="detail-header">
+        <h2>CUDA-Accelerated-T1w-Brain-Tumor-Segmentation <span class="flagship-badge">Flagship</span></h2>
+        <span class="detail-meta">CUDA C++ · Python · NumPy · Aug 2026 – Dec 2026 · Team of 4 · ECE501</span>
+      </div>
+      <p class="detail-summary">
+        Automated GPU-accelerated 3D T1w MRI (<code>.nii.gz</code>) tumor detection and segmentation pipeline built for <strong>ECE501 Digital Image Processing</strong> at Ahmedabad University.
+      </p>
+      <ul class="spec-list">
+        <li><strong>Atlas-Based Healthy Baseline:</strong> Uses tumor-free MRI scans as an atlas-based healthy-tissue baseline without requiring ground-truth labels.</li>
+        <li><strong>Hybrid Python + CUDA C++ Pipeline:</strong> Pairs canonical spatial alignment in Python/NumPy with custom CUDA C++ kernels and morphological refinement.</li>
+        <li><strong>Quantitative Output:</strong> Estimates approximate tumor volume, spatial location, and affected brain region with multi-panel axial slice visualization.</li>
+      </ul>
     </article>
 
     <article id="openmat" class="detail-block">
@@ -157,7 +172,7 @@
     </article>
 
     <footer class="site-footer">
-      <span>Kush Kelaiya · Compilers &amp; Languages</span>
+      <span>Kush Chaitanya Kelaiya · Compilers &amp; GPU Compute</span>
       <div class="footer-links">
         <a href="./index.html">Overview</a>
         <a href="./embedded.html">← Embedded</a>
