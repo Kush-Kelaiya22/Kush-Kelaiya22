@@ -80,24 +80,25 @@
       </div>
 
       <div class="projects-grid">
-        <article class="project-card" data-category="embedded">
+        <article class="project-card" data-category="compilers">
           <div>
             <div class="project-top">
-              <h3 class="project-title">RISC-Processor <span class="flagship-badge">Flagship</span></h3>
-              <span class="project-lang">Verilog + C++</span>
+              <h3 class="project-title">C-Plus <span class="flagship-badge">Flagship</span></h3>
+              <span class="project-lang">Clang / LLVM 23</span>
             </div>
             <p class="project-desc">
-              Custom RISC processor in Verilog HDL (ALU, RegFile, Control Unit, Testbench) paired with a C++ two-pass assembler for CSE302.
+              Systems language (<code>clang+</code>) targeting <code>x86_64</code> with <code>@embed</code>, <code>constexpr</code>/<code>consteval</code>, concepts, and C/C++ ABI interop.
             </p>
           </div>
           <div class="project-footer">
             <div class="tag-list">
-              <span class="tag">Verilog</span>
-              <span class="tag">Architecture</span>
+              <span class="tag">LLVM</span>
+              <span class="tag">Compilers</span>
             </div>
             <div class="project-links">
-              <a href="./embedded.html#risc-processor">Details</a>
-              <a href="https://github.com/Kush-Kelaiya22/RISC-Processor" target="_blank" rel="noopener noreferrer">Source</a>
+              <a href="./compilers.html#c-plus">Details &amp; Embed</a>
+              <a href="https://kush-kelaiya22.github.io/C-Plus/" target="_blank" rel="noopener noreferrer">Pages ↗</a>
+              <a href="https://github.com/Kush-Kelaiya22/C-Plus" target="_blank" rel="noopener noreferrer">Source</a>
             </div>
           </div>
         </article>
@@ -127,29 +128,6 @@
         <article class="project-card" data-category="compilers">
           <div>
             <div class="project-top">
-              <h3 class="project-title">C-Plus <span class="flagship-badge">Flagship</span></h3>
-              <span class="project-lang">Clang / LLVM 23</span>
-            </div>
-            <p class="project-desc">
-              Systems language (<code>clang+</code>) targeting <code>x86_64</code> with <code>@embed</code>, <code>constexpr</code>/<code>consteval</code>, concepts, and C/C++ ABI interop.
-            </p>
-          </div>
-          <div class="project-footer">
-            <div class="tag-list">
-              <span class="tag">LLVM</span>
-              <span class="tag">Compilers</span>
-            </div>
-            <div class="project-links">
-              <a href="./compilers.html#c-plus">Details &amp; Embed</a>
-              <a href="https://kush-kelaiya22.github.io/C-Plus/" target="_blank" rel="noopener noreferrer">Pages ↗</a>
-              <a href="https://github.com/Kush-Kelaiya22/C-Plus" target="_blank" rel="noopener noreferrer">Source</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="compilers">
-          <div>
-            <div class="project-top">
               <h3 class="project-title">CUDA-T1w-Brain-Tumor-Seg <span class="flagship-badge">Flagship</span></h3>
               <span class="project-lang">CUDA C++ · ECE501</span>
             </div>
@@ -165,29 +143,6 @@
             <div class="project-links">
               <a href="./compilers.html#cuda-mri">Details</a>
               <a href="https://github.com/Rushin-Mod/CUDA-Accelerated-T1w-Brain-Tumor-Segmentation" target="_blank" rel="noopener noreferrer">Source</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="compilers">
-          <div>
-            <div class="project-top">
-              <h3 class="project-title">OpenMat <span class="flagship-badge">Flagship</span></h3>
-              <span class="project-lang">C++20 · GPL-3.0</span>
-            </div>
-            <p class="project-desc">
-              GPU-accelerated open-source MATLAB alternative using Eigen 3.4, dynamic OpenCL/CUDA kernels, Dear ImGui, and ImPlot.
-            </p>
-          </div>
-          <div class="project-footer">
-            <div class="tag-list">
-              <span class="tag">CUDA</span>
-              <span class="tag">OpenCL</span>
-              <span class="tag">Eigen</span>
-            </div>
-            <div class="project-links">
-              <a href="./compilers.html#openmat">Details &amp; Docs</a>
-              <a href="https://github.com/Kush-Kelaiya22/OpenMat" target="_blank" rel="noopener noreferrer">Source</a>
             </div>
           </div>
         </article>
@@ -210,6 +165,51 @@
             <div class="project-links">
               <a href="#finance-risk">Details</a>
               <a href="https://github.com/Kush-Kelaiya22/Finance-and-Risk-Analysis" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="embedded">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">RISC-Processor</h3>
+              <span class="project-lang">Verilog + C++</span>
+            </div>
+            <p class="project-desc">
+              Custom RISC processor in Verilog HDL (ALU, RegFile, Control Unit, Testbench) paired with a C++ two-pass assembler for CSE302.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">Verilog</span>
+              <span class="tag">Architecture</span>
+            </div>
+            <div class="project-links">
+              <a href="./embedded.html#risc-processor">Details</a>
+              <a href="https://github.com/Kush-Kelaiya22/RISC-Processor" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="compilers">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">OpenMat</h3>
+              <span class="project-lang">C++20 · GPL-3.0</span>
+            </div>
+            <p class="project-desc">
+              GPU-accelerated open-source MATLAB alternative using Eigen 3.4, dynamic OpenCL/CUDA kernels, Dear ImGui, and ImPlot.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">CUDA</span>
+              <span class="tag">OpenCL</span>
+              <span class="tag">Eigen</span>
+            </div>
+            <div class="project-links">
+              <a href="./compilers.html#openmat">Details &amp; Docs</a>
+              <a href="https://github.com/Kush-Kelaiya22/OpenMat" target="_blank" rel="noopener noreferrer">Source</a>
             </div>
           </div>
         </article>
