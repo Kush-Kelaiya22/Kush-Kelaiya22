@@ -21,7 +21,7 @@
         <a href="./projects.html">Projects</a>
         <a href="./resume.html" class="hide-mobile">Resume</a>
         <button type="button" class="btn-nav" id="theme-toggle" aria-label="Toggle color theme">Dark</button>
-        <button type="button" class="btn-nav" id="print-btn">Print / PDF</button>
+        <a class="btn-nav" href="./Resume_Kush_Chaitanya_Kelaiya.pdf" download="Resume_Kush_Chaitanya_Kelaiya.pdf">Resume PDF</a>
       </div>
     </div>
   </nav>
@@ -81,7 +81,7 @@
       </ul>
     </article>
 
-    <div class="section-divider-label">Supporting Hardware &amp; Emulation</div>
+    <div class="section-divider-label">Supporting Hardware</div>
 
     <article id="eeprom" class="detail-block">
       <div class="detail-header">
@@ -89,25 +89,15 @@
         <span class="detail-meta">C++ · Microcontroller · Serial I/O</span>
       </div>
       <p class="detail-summary">
-        Microcontroller and host-PC utility enabling direct binary flashing onto EEPROM and flash memory chips, as well as reading chip contents back to the host machine over serial communication using <code>serialib</code>.
+        Microcontroller and host-PC utility enabling direct binary flashing onto EEPROM and flash memory chips, as well as reading chip contents back to the host machine over serial communication.
       </p>
+      <ul class="spec-list">
+        <li><strong>Host-to-Chip Transfer:</strong> Streams binary payloads between PC storage and microcontroller-attached EEPROM/flash memory.</li>
+        <li><strong>Serial Transport:</strong> Built on <code>serialib</code> for cross-platform serial communication between the host utility and microcontroller firmware.</li>
+      </ul>
       <div class="project-links">
         <a href="https://github.com/Kush-Kelaiya22/EEPROM_Reader_Writer" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
         <a href="https://github.com/imabot2/serialib" target="_blank" rel="noopener noreferrer">serialib Dependency ↗</a>
-      </div>
-    </article>
-
-    <article id="gameboy" class="detail-block">
-      <div class="detail-header">
-        <h2>GameBoy Emulator</h2>
-        <span class="detail-meta">C++23 · Hardware Emulation · MIT</span>
-      </div>
-      <p class="detail-summary">
-        Original GameBoy hardware emulator written from scratch in C++23, implementing CPU, GPU, and sound system emulation for standard GameBoy ROMs referencing the GameBoy Pan Docs architecture specification.
-      </p>
-      <div class="project-links">
-        <a href="https://github.com/Kush-Kelaiya22/GameBoy" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
-        <a href="https://gbdev.io/pandocs/" target="_blank" rel="noopener noreferrer">GameBoy Pan Docs Reference ↗</a>
       </div>
     </article>
 
