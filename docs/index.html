@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kush Kelaiya — Systems &amp; Compiler Engineering</title>
+  <meta name="description" content="Portfolio and resume of Kush Kelaiya: systems programming in C/C++20, GCC/LLVM compiler tooling, GPU-accelerated computing, and computer architecture." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top">kush-kelaiya22</a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills" class="hide-mobile">Skills</a>
+        <a href="#education" class="hide-mobile">Education</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="btn-print" id="print-btn">Print / PDF</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top" class="container">
+    <header class="masthead">
+      <h1>Kush Kelaiya</h1>
+      <p class="masthead-subtitle">Systems Programming · Compilers · Computer Architecture</p>
+      <div class="masthead-meta">
+        <span>Ahmedabad University, India</span>
+        <a href="mailto:kelaiyakush@gmail.com">kelaiyakush@gmail.com</a>
+        <a href="https://github.com/Kush-Kelaiya22" target="_blank" rel="noopener noreferrer">github.com/Kush-Kelaiya22</a>
+        <a href="https://www.linkedin.com/in/kush-kelaiya-920345322/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="overview-heading">
+      <h2 id="overview-heading" class="section-title">Overview</h2>
+      <p class="overview-text">
+        Computer Science &amp; Engineering student at Ahmedabad University focused on low-level systems programming,
+        compiler infrastructure, and hardware-software co-design. My work spans compile-time memory safety plugins for GCC,
+        LLVM tooling, GPU-accelerated numerical computing in C++20, Verilog processor design, and cycle-accurate emulation.
+      </p>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <h2 id="projects-heading" class="section-title">Selected Projects</h2>
+        <div class="filter-group" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="compilers" aria-pressed="false">Compilers &amp; Systems</button>
+          <button type="button" class="filter-btn" data-filter="hardware" aria-pressed="false">Hardware &amp; Emulation</button>
+          <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Tools &amp; Research</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="compilers">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">Safe-C</h3>
+              <span class="project-lang">C++20</span>
+            </div>
+            <p class="project-desc">
+              Native compile-time memory safety plugin and toolchain addon for GCC and G++, using static and typestate analysis to catch memory errors at build time.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">GCC Plugin</span>
+              <span class="tag">Typestate</span>
+              <span class="tag">MinGW-w64</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kush-Kelaiya22/Safe-C" target="_blank" rel="noopener noreferrer">Source</a>
+              <a href="https://kush-kelaiya22.github.io/Safe-C/" target="_blank" rel="noopener noreferrer">Docs</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="compilers">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">OpenMat</h3>
+              <span class="project-lang">C++20</span>
+            </div>
+            <p class="project-desc">
+              Lightweight, GPU-accelerated open-source MATLAB alternative licensed under GPL-3.0, combining Eigen linear algebra with CUDA/OpenCL backends and ImGui visualization.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">CUDA</span>
+              <span class="tag">OpenCL</span>
+              <span class="tag">Eigen</span>
+              <span class="tag">ImGui</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kush-Kelaiya22/OpenMat" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="hardware">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">RISC-Processor</h3>
+              <span class="project-lang">Verilog</span>
+            </div>
+            <p class="project-desc">
+              Custom RISC processor designed for CSE302 Computer Architecture, structured with modular datapath and control components for future ISA expansion.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">Verilog</span>
+              <span class="tag">Architecture</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kush-Kelaiya22/RISC-Processor" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="hardware">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">GameBoy</h3>
+              <span class="project-lang">C++</span>
+            </div>
+            <p class="project-desc">
+              Fast, efficient GameBoy emulator written from scratch in C++, implementing CPU instruction decoding, memory mapping, and support for standard GameBoy ROMs.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">Emulation</span>
+              <span class="tag">Systems</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kush-Kelaiya22/GameBoy" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="hardware">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">EEPROM_Reader_Writer</h3>
+              <span class="project-lang">C++</span>
+            </div>
+            <p class="project-desc">
+              Microcontroller host utility for dumping binary files onto flash/EEPROM chips and reading chip contents back to a PC.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">Embedded</span>
+              <span class="tag">Firmware</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kush-Kelaiya22/EEPROM_Reader_Writer" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="compilers">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">C-Plus</h3>
+              <span class="project-lang">LLVM</span>
+            </div>
+            <p class="project-desc">
+              Language and compiler infrastructure experiment built on top of the LLVM toolchain.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">LLVM</span>
+              <span class="tag">Compilers</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kush-Kelaiya22/C-Plus" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="tools">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">Finance-and-Risk-Analysis</h3>
+              <span class="project-lang">Python</span>
+            </div>
+            <p class="project-desc">
+              Quantitative study demonstrating how probability theory and algorithmic modeling apply to financial risk analysis.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">Jupyter</span>
+              <span class="tag">Algorithms</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kush-Kelaiya22/Finance-and-Risk-Analysis" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="tools">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">ship-at-sea.nvim</h3>
+              <span class="project-lang">Lua</span>
+            </div>
+            <p class="project-desc">
+              High-contrast matte-black Neovim and NvChad (base46) colorscheme ported from Ship at Sea.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">Neovim</span>
+              <span class="tag">base46</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kush-Kelaiya22/ship-at-sea.nvim" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <p>C, C++20, Verilog, Python, Lua, LLVM IR</p>
+        </div>
+        <div class="skill-group">
+          <h3>Compilers &amp; Analysis</h3>
+          <p>GCC Plugins, LLVM, Static &amp; Typestate Analysis, MinGW-w64</p>
+        </div>
+        <div class="skill-group">
+          <h3>Systems &amp; Hardware</h3>
+          <p>RISC Processor Design, Emulation, Microcontrollers, EEPROM/Flash</p>
+        </div>
+        <div class="skill-group">
+          <h3>Compute &amp; Libraries</h3>
+          <p>CUDA, OpenCL, Eigen, Dear ImGui, ImPlot</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <h2 id="education-heading" class="section-title">Education</h2>
+      <div class="edu-item">
+        <div>
+          <div class="edu-school">Ahmedabad University</div>
+          <div class="edu-detail">Computer Science &amp; Engineering · Relevant coursework: CSE302 Computer Architecture</div>
+        </div>
+        <div class="edu-loc">Ahmedabad, India</div>
+      </div>
+    </section>
+
+    <footer id="contact" class="site-footer">
+      <span>Kush Kelaiya · Portfolio &amp; Resume</span>
+      <div class="footer-links">
+        <a href="mailto:kelaiyakush@gmail.com">Email</a>
+        <a href="https://github.com/Kush-Kelaiya22" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kush-kelaiya-920345322/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://instagram.com/kushkelaiya" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>
