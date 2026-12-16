@@ -6,9 +6,18 @@
   --border: #e4e1d8;
   --accent: #1d3557;
   --accent-soft: #eef2f6;
-  --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --font-mono: "JetBrainsMono Nerd Font", "JetBrainsMono NF", "JetBrains Mono", "Monocraft Nerd Font", "Monocraft NF", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #111214;
+  --surface: #181a1e;
+  --ink: #ecebe6;
+  --muted: #9a9890;
+  --border: #2a2d34;
+  --accent: #7aa2c4;
+  --accent-soft: #1f2730;
 }
 
 *,
@@ -29,6 +38,7 @@ body {
   color: var(--ink);
   font-family: var(--font-sans);
   line-height: 1.6;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 a {
@@ -43,7 +53,7 @@ a:hover {
 }
 
 .container {
-  max-width: 880px;
+  max-width: 900px;
   margin: 0 auto;
   padding: 0 24px;
 }
@@ -53,8 +63,7 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(250, 249, 246, 0.94);
-  backdrop-filter: blur(6px);
+  background: var(--bg);
   border-bottom: 1px solid var(--border);
 }
 
@@ -71,14 +80,15 @@ a:hover {
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--ink);
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 20px;
-  font-size: 0.875rem;
+  gap: 18px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
 }
 
 .nav-links a {
@@ -90,10 +100,10 @@ a:hover {
   border-bottom-color: var(--ink);
 }
 
-.btn-print {
+.btn-nav {
   font-family: var(--font-mono);
-  font-size: 0.78rem;
-  padding: 5px 10px;
+  font-size: 0.76rem;
+  padding: 4px 10px;
   background: var(--surface);
   color: var(--ink);
   border: 1px solid var(--border);
@@ -101,38 +111,51 @@ a:hover {
   cursor: pointer;
 }
 
-.btn-print:hover {
+.btn-nav:hover {
   border-color: var(--ink);
 }
 
 /* Masthead */
 .masthead {
-  padding: 52px 0 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+  padding: 48px 0 32px;
   border-bottom: 1px solid var(--border);
 }
 
 .masthead h1 {
   margin: 0 0 8px;
-  font-family: var(--font-serif);
-  font-size: 2.4rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-family: var(--font-mono);
+  font-size: 2.1rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
   line-height: 1.15;
 }
 
 .masthead-subtitle {
-  margin: 0 0 12px;
-  font-size: 1.05rem;
+  margin: 0 0 6px;
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.masthead-loc {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
   color: var(--muted);
 }
 
-.masthead-meta {
+.masthead-links {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 18px;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
   font-family: var(--font-mono);
-  font-size: 0.82rem;
-  color: var(--muted);
+  font-size: 0.8rem;
 }
 
 /* Sections */
@@ -156,10 +179,16 @@ a:hover {
 
 .section-title {
   margin: 0 0 16px;
-  font-family: var(--font-serif);
-  font-size: 1.35rem;
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
   font-weight: 600;
   letter-spacing: -0.01em;
+}
+
+.section-index {
+  color: var(--accent);
+  font-weight: 500;
+  margin-right: 4px;
 }
 
 .section-header .section-title {
@@ -168,9 +197,10 @@ a:hover {
 
 .overview-text {
   margin: 0;
-  max-width: 72ch;
+  max-width: 74ch;
   color: var(--ink);
-  font-size: 1rem;
+  font-size: 0.98rem;
+  line-height: 1.7;
 }
 
 /* Filter Controls */
@@ -182,7 +212,7 @@ a:hover {
 
 .filter-btn {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   padding: 4px 10px;
   background: transparent;
   color: var(--muted);
@@ -198,7 +228,7 @@ a:hover {
 
 .filter-btn[aria-pressed="true"] {
   background: var(--accent);
-  color: #ffffff;
+  color: var(--bg);
   border-color: var(--accent);
 }
 
@@ -216,7 +246,13 @@ a:hover {
   padding: 18px 20px;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 4px;
+  border-left: 3px solid var(--accent);
+  border-radius: 3px;
+  transition: border-color 0.15s ease;
+}
+
+.project-card:hover {
+  border-color: var(--ink);
 }
 
 .project-card[hidden] {
@@ -233,7 +269,8 @@ a:hover {
 
 .project-title {
   margin: 0;
-  font-size: 1.02rem;
+  font-family: var(--font-mono);
+  font-size: 0.98rem;
   font-weight: 600;
   color: var(--ink);
 }
@@ -247,9 +284,9 @@ a:hover {
 
 .project-desc {
   margin: 0 0 14px;
-  font-size: 0.9rem;
+  font-size: 0.89rem;
   color: var(--muted);
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .project-footer {
@@ -270,7 +307,7 @@ a:hover {
 
 .tag {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.71rem;
   padding: 2px 7px;
   background: var(--accent-soft);
   color: var(--accent);
@@ -288,21 +325,30 @@ a:hover {
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px 28px;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.skill-group {
+  background: var(--surface);
+  padding: 16px 18px;
 }
 
 .skill-group h3 {
-  margin: 0 0 4px;
+  margin: 0 0 6px;
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--muted);
+  color: var(--accent);
 }
 
 .skill-group p {
   margin: 0;
-  font-size: 0.94rem;
+  font-size: 0.9rem;
   color: var(--ink);
 }
 
@@ -312,22 +358,27 @@ a:hover {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px 24px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 3px;
 }
 
 .edu-school {
+  font-family: var(--font-mono);
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 0.96rem;
 }
 
 .edu-detail {
   color: var(--muted);
-  font-size: 0.92rem;
-  margin-top: 2px;
+  font-size: 0.89rem;
+  margin-top: 4px;
 }
 
 .edu-loc {
   font-family: var(--font-mono);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--muted);
 }
 
@@ -335,7 +386,8 @@ a:hover {
 .site-footer {
   padding: 28px 0 48px;
   border-top: 1px solid var(--border);
-  font-size: 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
   color: var(--muted);
   display: flex;
   justify-content: space-between;
@@ -346,8 +398,6 @@ a:hover {
 .footer-links {
   display: flex;
   gap: 16px;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
 }
 
 @media (max-width: 680px) {
@@ -357,11 +407,15 @@ a:hover {
   }
 
   .masthead {
-    padding: 36px 0 24px;
+    padding: 32px 0 24px;
   }
 
   .masthead h1 {
-    font-size: 1.95rem;
+    font-size: 1.75rem;
+  }
+
+  .masthead-links {
+    align-items: flex-start;
   }
 
   .nav-links a.hide-mobile {
@@ -370,16 +424,25 @@ a:hover {
 }
 
 @media print {
+  [data-theme="dark"],
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --ink: #000000;
+    --muted: #444444;
+    --border: #cccccc;
+    --accent: #000000;
+    --accent-soft: #f2f2f2;
+  }
+
   body {
-    background: #ffffff;
-    color: #000000;
-    font-size: 10.5pt;
+    font-size: 10pt;
     line-height: 1.45;
   }
 
   .site-nav,
   .filter-group,
-  .btn-print {
+  .btn-nav {
     display: none !important;
   }
 
@@ -393,14 +456,13 @@ a:hover {
   }
 
   .section {
-    padding: 16px 0;
+    padding: 14px 0;
     break-inside: avoid;
   }
 
   .project-card {
     break-inside: avoid;
-    border-color: #cccccc;
-    padding: 12px 14px;
+    padding: 10px 12px;
   }
 
   a {
