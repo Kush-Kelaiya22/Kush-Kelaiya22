@@ -3,7 +3,6 @@
   const themeToggle = document.getElementById("theme-toggle");
   const filterButtons = document.querySelectorAll(".filter-btn");
   const projectCards = document.querySelectorAll(".project-card");
-  const printButton = document.getElementById("print-btn");
   const embedToggles = document.querySelectorAll(".embed-toggle");
 
   const savedTheme = localStorage.getItem("theme");
@@ -53,10 +52,4 @@
       toggle.textContent = isHidden ? "Collapse" : "Expand";
     });
   });
-
-  if (printButton) {
-    printButton.addEventListener("click", () => {
-      window.print();
-    });
-  }
 })();

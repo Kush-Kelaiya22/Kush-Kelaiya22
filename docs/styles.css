@@ -612,33 +612,6 @@ a:hover {
   display: none;
 }
 
-/* Color Swatches (ship-at-sea.nvim) */
-.swatch-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 10px 0 14px;
-}
-
-.swatch {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 3px 8px;
-  border: 1px solid var(--border);
-  border-radius: 2px;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  background: var(--bg);
-}
-
-.swatch-dot {
-  width: 12px;
-  height: 12px;
-  border-radius: 2px;
-  border: 1px solid var(--border);
-}
-
 /* Skills Grid */
 .skills-grid {
   display: grid;
