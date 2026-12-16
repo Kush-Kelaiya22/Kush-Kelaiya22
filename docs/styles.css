@@ -348,6 +348,36 @@ a:hover {
   display: none;
 }
 
+.project-card.featured-wide {
+  grid-column: 1 / -1;
+}
+
+.flagship-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 2px;
+  vertical-align: middle;
+  margin-left: 6px;
+}
+
+.section-divider-label {
+  margin: 28px 0 4px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
 .project-top {
   display: flex;
   align-items: baseline;

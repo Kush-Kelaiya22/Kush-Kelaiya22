@@ -61,45 +61,45 @@
         <a class="focus-card" href="./compilers.html">
           <div>
             <h3>Compilers &amp; Languages</h3>
-            <p>Compile-time memory safety GCC/G++ plugin, Clang/LLVM 23 systems language, and GPU-accelerated numerical computing.</p>
+            <p>Safe-C GCC/G++ memory safety plugin, C-Plus on Clang/LLVM 23, and OpenMat GPU-accelerated compute engine.</p>
           </div>
           <span class="focus-cta">Explore Compilers →</span>
         </a>
 
-        <a class="focus-card" href="./resume.html">
+        <a class="focus-card" href="./projects.html#finance-risk">
           <div>
-            <h3>Resume &amp; Archive</h3>
-            <p>Complete repository index, coursework at Ahmedabad University, technical skills matrix, and printable CV.</p>
+            <h3>Quantitative &amp; Archive</h3>
+            <p>5-milestone Finance &amp; Risk Analysis study using randomized algorithms, plus the complete repository index.</p>
           </div>
-          <span class="focus-cta">View Resume →</span>
+          <span class="focus-cta">Explore Research &amp; Index →</span>
         </a>
       </div>
     </section>
 
     <section class="section" aria-labelledby="highlights-heading">
       <div class="section-header">
-        <h2 id="highlights-heading" class="section-title"><span class="section-index">03 /</span> Highlighted Work</h2>
-        <a href="./projects.html" class="focus-cta">All 8 projects →</a>
+        <h2 id="highlights-heading" class="section-title"><span class="section-index">03 /</span> Flagship Projects</h2>
+        <a href="./projects.html" class="focus-cta">All 8 repositories →</a>
       </div>
 
       <div class="projects-grid">
         <article class="project-card">
           <div>
             <div class="project-top">
-              <h3 class="project-title">RISC-Processor</h3>
+              <h3 class="project-title">RISC-Processor <span class="flagship-badge">Flagship</span></h3>
               <span class="project-lang">Verilog + C++</span>
             </div>
             <p class="project-desc">
-              Custom RISC datapath and control unit in Verilog HDL paired with a native C++ two-pass assembler for CSE302.
+              Custom RISC datapath and control unit in Verilog HDL paired with a native C++ two-pass assembler and simulation testbench for CSE302.
             </p>
           </div>
           <div class="project-footer">
             <div class="tag-list">
-              <span class="tag">Architecture</span>
-              <span class="tag">Assembler</span>
+              <span class="tag">Verilog</span>
+              <span class="tag">Two-Pass Assembler</span>
             </div>
             <div class="project-links">
-              <a href="./embedded.html#risc-processor">Details</a>
+              <a href="./embedded.html#risc-processor">Deep Dive</a>
               <a href="https://github.com/Kush-Kelaiya22/RISC-Processor" target="_blank" rel="noopener noreferrer">Source</a>
             </div>
           </div>
@@ -108,38 +108,16 @@
         <article class="project-card">
           <div>
             <div class="project-top">
-              <h3 class="project-title">EEPROM_Reader_Writer</h3>
-              <span class="project-lang">C++</span>
+              <h3 class="project-title">Safe-C <span class="flagship-badge">Flagship</span></h3>
+              <span class="project-lang">C++20 · GCC Plugin</span>
             </div>
             <p class="project-desc">
-              Microcontroller host utility for flashing binary images onto EEPROM/flash chips and dumping memory back to a PC.
+              Native compile-time memory safety plugin for GCC and G++ enforcing safety via GIMPLE RPO and AST/token passes with zero runtime overhead.
             </p>
           </div>
           <div class="project-footer">
             <div class="tag-list">
-              <span class="tag">Embedded</span>
-              <span class="tag">Serial I/O</span>
-            </div>
-            <div class="project-links">
-              <a href="./embedded.html#eeprom">Details</a>
-              <a href="https://github.com/Kush-Kelaiya22/EEPROM_Reader_Writer" target="_blank" rel="noopener noreferrer">Source</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <div class="project-top">
-              <h3 class="project-title">Safe-C</h3>
-              <span class="project-lang">C++20</span>
-            </div>
-            <p class="project-desc">
-              Native compile-time memory safety plugin for GCC and G++ enforcing safety via GIMPLE RPO and AST/token passes.
-            </p>
-          </div>
-          <div class="project-footer">
-            <div class="tag-list">
-              <span class="tag">GCC Plugin</span>
+              <span class="tag">GIMPLE RPO</span>
               <span class="tag">Zero Overhead</span>
             </div>
             <div class="project-links">
@@ -152,21 +130,66 @@
         <article class="project-card">
           <div>
             <div class="project-top">
-              <h3 class="project-title">C-Plus</h3>
+              <h3 class="project-title">C-Plus <span class="flagship-badge">Flagship</span></h3>
               <span class="project-lang">Clang / LLVM 23</span>
             </div>
             <p class="project-desc">
-              Systems language and compiler (`clang+`) built on LLVM 23.1.7 featuring `@embed`, `constexpr`/`consteval`, and C/C++ ABI interop.
+              Systems language (<code>clang+</code>) built on LLVM 23.1.7 targeting <code>x86_64</code> with <code>@embed</code>, <code>constexpr</code>/<code>consteval</code>, and C/C++ ABI interop.
             </p>
           </div>
           <div class="project-footer">
             <div class="tag-list">
-              <span class="tag">LLVM</span>
+              <span class="tag">LLVM 23</span>
               <span class="tag">x86_64</span>
             </div>
             <div class="project-links">
-              <a href="./compilers.html#c-plus">Details</a>
+              <a href="./compilers.html#c-plus">Deep Dive</a>
               <a href="https://github.com/Kush-Kelaiya22/C-Plus" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">OpenMat <span class="flagship-badge">Flagship</span></h3>
+              <span class="project-lang">C++20 · CUDA/OpenCL</span>
+            </div>
+            <p class="project-desc">
+              Modular GPU-accelerated open-source MATLAB alternative using Eigen 3.4, dynamic CUDA/OpenCL kernels, and Dear ImGui/ImPlot.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">CUDA</span>
+              <span class="tag">Eigen 3.4</span>
+            </div>
+            <div class="project-links">
+              <a href="./compilers.html#openmat">Details &amp; Docs</a>
+              <a href="https://github.com/Kush-Kelaiya22/OpenMat" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card featured-wide">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">Finance-and-Risk-Analysis <span class="flagship-badge">Flagship</span></h3>
+              <span class="project-lang">Python · Randomized Algorithms · CSE400</span>
+            </div>
+            <p class="project-desc">
+              Five-milestone quantitative research and algorithmic study applying probability theory and randomized algorithms (<code>randomized_algo.ipynb</code>, <code>final_comparison.ipynb</code>) to financial risk modeling, backed by base-paper analysis and LaTeX lecture scribes.
+            </p>
+          </div>
+          <div class="project-footer">
+            <div class="tag-list">
+              <span class="tag">CSE400</span>
+              <span class="tag">Randomized Algorithms</span>
+              <span class="tag">5 Milestones</span>
+            </div>
+            <div class="project-links">
+              <a href="./projects.html#finance-risk">Deep Dive</a>
+              <a href="https://github.com/Kush-Kelaiya22/Finance-and-Risk-Analysis" target="_blank" rel="noopener noreferrer">Source</a>
             </div>
           </div>
         </article>
