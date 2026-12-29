@@ -6,7 +6,7 @@
 
 <p align="left">
   <a href="https://github.com/Kush-Kelaiya22">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/kush-kelaiya-920345322/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/kush-kelaiya/">LinkedIn</a> ·
   <a href="https://instagram.com/kushkelaiya">Instagram</a> ·
   <a href="mailto:kelaiyakush@gmail.com">Email</a>
 </p>
